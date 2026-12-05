@@ -52,7 +52,7 @@
 | Ресурс | Ссылка |
 |---|---|
 | Репозиторий GitHub | [https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026)                                                         |
-| Доска задач        | [https://ssau.saas.sferaplatform.ru/tasks/area/tpivt7_26/view/65/board/21](https://ssau.saas.sferaplatform.ru/tasks/area/tpivt7_26/view/65/board/21) |
+| Доска задач        | [https://github.com/users/Alexge554/projects/1](https://github.com/users/Alexge554/projects/1) |
 | Рабочий чат        | ссылка-приглашение у Scrum Master                                                                                     |
 | Файл с макетами    | [Макеты](Макеты)                                                                               |
 | Демо-стенд         | появится к первому MVP                                                                                                                                      |
