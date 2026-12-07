@@ -317,3 +317,15 @@
 </tr>
 </tbody>
 </table>
+
+07.12.2026
+
+| Участник | Все ли задачи на этом этапе выполнены | Что планируется | Блокеры |
+|---|---|---|---|
+| Гулый А.С.       | нет                                       | Сделать задачу https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328059650&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C54                         |              |
+| Борисов В.Д.     | нет                                       | Сделать задачу https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328059050&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C47                     |              |
+| Колышева В.Д.    | нет                                       | Сделать задачи https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328058664&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C44 и https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328059233&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C49           |              |
+| Ксенофонтов В.Д. | нет                                       | Сделать задачу https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328058367&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C41                              | отсутствовал |
+| Поваренко В.Б.   | нет                                       | Сделать задачу https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328080501&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C55                           |              |
+| Веселкин М.      | нет                                       | Сделать задачу https://github.com/users/Alexge554/projects/1/views/1?pane=issue&itemId=328058911&issue=Alexge554%7Ctpivt7_26.tp_ivt_team7_2026%7C45 после того как доделают бек по этому разделу |              |
+| Урюпин Н.        | нет                                       |                                                           | отсутствовал |
