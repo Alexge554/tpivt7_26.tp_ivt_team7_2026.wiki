@@ -1,0 +1,80 @@
+{
+  "analysis": {
+    "id": "310debe8-81e5-40b0-b4bf-9729d4ddb6cb",
+    "project_id": "6cc471ba-5e9e-4be1-8a6d-458396903ef1",
+    "project": {
+      "id": "6cc471ba-5e9e-4be1-8a6d-458396903ef1",
+      "name": "Reliability fixture",
+      "repo_full_name": "fixture/reliability-133512032346297"
+    },
+    "pull_request": {
+      "number": 54,
+      "title": "Reliability fixture",
+      "url": "https://github.com/fixture/reliability-133512032346297/pull/54",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "source": "web",
+    "status": "completed",
+    "check_types": [
+      "static"
+    ],
+    "progress": {
+      "stage": "report",
+      "files_total": 2,
+      "files_done": 2
+    },
+    "created_at": "2026-12-07T11:04:41.114162Z",
+    "started_at": "2026-12-07T11:04:41.122161Z",
+    "finished_at": "2026-12-07T11:04:41.175402Z",
+    "summary": {
+      "llm": {
+        "enabled": false
+      },
+      "by_category": {
+        "Security": 0,
+        "Reliability": 0,
+        "Performance": 0,
+        "Maintainability": 0
+      },
+      "by_severity": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 0,
+        "INFO": 0
+      },
+      "files_skipped": [],
+      "files_analyzed": 2,
+      "findings_total": 0,
+      "rules_disabled": [
+        "MNT-001",
+        "PERF-001",
+        "PERF-002",
+        "PERF-003",
+        "PERF-004",
+        "PERF-005",
+        "PERF-006",
+        "REL-001",
+        "REL-003",
+        "REL-004",
+        "REL-005",
+        "REL-006",
+        "REL-007"
+      ],
+      "rules_not_run_llm": [
+        "REL-002",
+        "SEC-003"
+      ],
+      "rules_not_implemented": [
+        "SEC-002",
+        "SEC-006",
+        "SEC-007",
+        "SEC-008",
+        "SEC-010"
+      ],
+      "duration_sec": 0
+    },
+    "is_owner": true
+  },
+  "findings": []
+}

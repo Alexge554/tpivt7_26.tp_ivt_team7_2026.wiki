@@ -1,0 +1,201 @@
+{
+  "analysis": {
+    "id": "cbb8467f-2b4e-4272-a3f4-022a631d2c77",
+    "project_id": "6cc471ba-5e9e-4be1-8a6d-458396903ef1",
+    "project": {
+      "id": "6cc471ba-5e9e-4be1-8a6d-458396903ef1",
+      "name": "Reliability fixture",
+      "repo_full_name": "fixture/reliability-133512032346297"
+    },
+    "pull_request": {
+      "number": 54,
+      "title": "Reliability fixture",
+      "url": "https://github.com/fixture/reliability-133512032346297/pull/54",
+      "head_sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "source": "web",
+    "status": "completed",
+    "check_types": [
+      "static"
+    ],
+    "progress": {
+      "stage": "report",
+      "files_total": 2,
+      "files_done": 2
+    },
+    "created_at": "2026-12-07T11:04:40.629705Z",
+    "started_at": "2026-12-07T11:04:40.668944Z",
+    "finished_at": "2026-12-07T11:04:40.767902Z",
+    "summary": {
+      "llm": {
+        "enabled": false
+      },
+      "by_category": {
+        "Security": 0,
+        "Reliability": 7,
+        "Performance": 0,
+        "Maintainability": 0
+      },
+      "by_severity": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 7,
+        "LOW": 0,
+        "INFO": 0
+      },
+      "files_skipped": [],
+      "files_analyzed": 2,
+      "findings_total": 7,
+      "rules_disabled": [
+        "MNT-001",
+        "PERF-001",
+        "PERF-002",
+        "PERF-003",
+        "PERF-004",
+        "PERF-005",
+        "PERF-006"
+      ],
+      "rules_not_run_llm": [
+        "REL-002",
+        "SEC-003"
+      ],
+      "rules_not_implemented": [
+        "SEC-002",
+        "SEC-006",
+        "SEC-007",
+        "SEC-008",
+        "SEC-010"
+      ],
+      "duration_sec": 0
+    },
+    "is_owner": true
+  },
+  "findings": [
+    {
+      "id": "3e6f5a48-414b-407a-897c-0d24357ecc0c",
+      "rule_id": "REL-001",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.java",
+      "line_start": 7,
+      "line_end": 7,
+      "snippet": "        try { save(); } catch (Exception e) {}",
+      "message": "Пустой блок catch: ошибка скрывается от вызывающего кода.",
+      "recommendation": "Логировать ошибку с контекстом и пробросить её либо преобразовать в осмысленный результат. Если игнорирование намеренное, оставить комментарий ignore: с причиной.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    },
+    {
+      "id": "8e0d7759-e3b1-4467-8f3b-3bbc82a81dcb",
+      "rule_id": "REL-003",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.java",
+      "line_start": 8,
+      "line_end": 8,
+      "snippet": "        InputStream input = new FileInputStream(\"example.txt\");",
+      "message": "Ресурс InputStream создаётся вне try-with-resources и не закрывается в finally.",
+      "recommendation": "Использовать try-with-resources.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    },
+    {
+      "id": "94e154a9-74d1-4b7c-bfec-4eeb5c47c372",
+      "rule_id": "REL-006",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.java",
+      "line_start": 9,
+      "line_end": 9,
+      "snippet": "        value.get();",
+      "message": "Optional.get() без проверки наличия значения.",
+      "recommendation": "Использовать orElseThrow с осмысленным исключением, orElse или ifPresent.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    },
+    {
+      "id": "b36498c3-32c2-4adc-87ee-195674394c9d",
+      "rule_id": "REL-007",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.java",
+      "line_start": 10,
+      "line_end": 10,
+      "snippet": "        if (role == \"ADMIN\") save();",
+      "message": "Строки сравниваются оператором ==: сравниваются ссылки, а не содержимое.",
+      "recommendation": "Использовать .equals(): \"ADMIN\".equals(role) или Objects.equals(a, b).",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    },
+    {
+      "id": "1e18b0e2-50bc-4ba8-93a9-4f7f3f2fca40",
+      "rule_id": "REL-007",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.java",
+      "line_start": 13,
+      "line_end": 13,
+      "snippet": "        if (role == \"OWNER\") save();",
+      "message": "Строки сравниваются оператором ==: сравниваются ссылки, а не содержимое.",
+      "recommendation": "Использовать .equals(): \"ADMIN\".equals(role) или Objects.equals(a, b).",
+      "suggested_fix": null,
+      "suppressed": true,
+      "feedback": null
+    },
+    {
+      "id": "9afe66a7-2f59-485f-a0d9-fa256309b08e",
+      "rule_id": "REL-004",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.tsx",
+      "line_start": 5,
+      "line_end": 5,
+      "snippet": "    setInterval(() => console.log('tick'), 1000);",
+      "message": "Таймер setInterval в эффекте не отменяется при размонтировании компонента.",
+      "recommendation": "Вернуть из эффекта функцию очистки с clearInterval.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    },
+    {
+      "id": "db0f9a13-7911-47ea-97d8-4934065f2441",
+      "rule_id": "REL-005",
+      "check_type": "static",
+      "category": "Reliability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/fixtures/reliability-pr/Example.tsx",
+      "line_start": 7,
+      "line_end": 7,
+      "snippet": "  fetch('/status');",
+      "message": "Промис из fetch() не ожидается: ошибка останется необработанной.",
+      "recommendation": "Добавить await, вернуть промис или явно обработать ошибку через .catch; для явного «запустить и забыть» — void.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null
+    }
+  ]
+}
