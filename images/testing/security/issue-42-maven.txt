@@ -1,0 +1,55 @@
+Local base: 3f7396170bda2d60f95bc7fe0ac77322d741258f
+
+Full Maven suite (clean master)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.264 s -- in ru.ssau.autoreview.analysis.JavaComplexityTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in ru.ssau.autoreview.analysis.MaintainabilityAnalyzerTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in ru.ssau.autoreview.analysis.PerformanceAnalyzerTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s -- in ru.ssau.autoreview.analysis.ServerSecurityAnalyzerTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in ru.ssau.autoreview.analysis.TypeScriptComplexityTests
+[INFO] Tests run: 42, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.176 s -- in ru.ssau.autoreview.AuthenticationHttpTests
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.359 s -- in ru.ssau.autoreview.controller.ProjectControllerTests
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.088 s -- in ru.ssau.autoreview.controller.ProjectSettingsControllerTests
+[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.120 s -- in ru.ssau.autoreview.EntityIdentityTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.985 s -- in ru.ssau.autoreview.EntityRepositoryMappingTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.121 s -- in ru.ssau.autoreview.eval.EvaluationTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ru.ssau.autoreview.github.ChangedLinesTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.206 s -- in ru.ssau.autoreview.github.GithubAppAuthenticationTests
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.840 s -- in ru.ssau.autoreview.github.GithubPullRequestClientTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.318 s -- in ru.ssau.autoreview.github.GithubRepositoryClientTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.618 s -- in ru.ssau.autoreview.llm.DeepSeekProviderTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.623 s -- in ru.ssau.autoreview.llm.fix.FixServiceTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ru.ssau.autoreview.llm.fix.PatchTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.100 s -- in ru.ssau.autoreview.llm.LlmCacheServiceTests
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in ru.ssau.autoreview.llm.LlmConfigurationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.107 s -- in ru.ssau.autoreview.llm.LlmGatewayTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.103 s -- in ru.ssau.autoreview.llm.LlmSessionTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.223 s -- in ru.ssau.autoreview.llm.LlmVerifierTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in ru.ssau.autoreview.llm.prompt.CodeContextTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in ru.ssau.autoreview.llm.prompt.JsonSchemaValidatorTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 s -- in ru.ssau.autoreview.llm.prompt.PromptBuilderTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 s -- in ru.ssau.autoreview.llm.prompt.PromptCatalogTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.ssau.autoreview.llm.prompt.SecretMaskerTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ru.ssau.autoreview.llm.rules.HttpHandlersTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.211 s -- in ru.ssau.autoreview.service.AnalysisLaunchServiceTests
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in ru.ssau.autoreview.service.AnalysisLaunchSettingsTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in ru.ssau.autoreview.service.AnalysisSourceCleanupTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in ru.ssau.autoreview.service.AnalysisSourceStorageTests
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.097 s -- in ru.ssau.autoreview.service.AnalysisStoreTests
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.212 s -- in ru.ssau.autoreview.service.AnalysisWorkerTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in ru.ssau.autoreview.service.CheckSettingsServiceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 s -- in ru.ssau.autoreview.service.DependencyHealthServiceTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in ru.ssau.autoreview.service.ProjectPullRequestServiceTests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.155 s -- in ru.ssau.autoreview.service.ProjectServiceTests
+[INFO] Tests run: 73, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.119 s -- in ru.ssau.autoreview.service.ReliabilityAnalysisServiceTests
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in ru.ssau.autoreview.service.SecurityAnalysisServiceTests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in ru.ssau.autoreview.service.UserSessionServiceTests
+[INFO] Tests run: 453, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+Additional Maven run (local suppression, test paths and mixed source fixture)
+ServerExamples.java: [SEC-002@5-5:CRITICAL, SEC-006@9-9:CRITICAL, SEC-007@13-13:HIGH, SEC-008@19-19:HIGH, SEC-010@24-25:HIGH, SEC-001@28-28:HIGH, SEC-005@31-31:MEDIUM]
+SafeServerExamples.java: []
+BrowserExamples.tsx: [SEC-004@3-3:HIGH, SEC-009@11-11:HIGH]
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.193 s -- in ru.ssau.autoreview.analysis.ServerSecurityAnalyzerTests
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
