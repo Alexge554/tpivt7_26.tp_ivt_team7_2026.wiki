@@ -1,0 +1,68 @@
+{
+  "analysis": {
+    "id": "ffe4cbb8-67fc-4adc-aafa-add53386a75a",
+    "project_id": "777ed85f-c036-4c14-94e8-3bd77ae5b44a",
+    "project": {
+      "id": "777ed85f-c036-4c14-94e8-3bd77ae5b44a",
+      "name": "MNT 8a8e642f-7376-4368-a693-6d728b39303f",
+      "repo_full_name": "Alexge554/tpivt7_26.tp_ivt_team7_2026"
+    },
+    "pull_request": {
+      "number": 103,
+      "title": "[Testing] Протестировать правило сопровождаемости, его описание и результаты анализа",
+      "url": "https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/pull/103",
+      "head_sha": "74db3eced1923683ff35957f4cd694b895c8a4f0"
+    },
+    "source": "web",
+    "status": "completed",
+    "check_types": [
+      "static"
+    ],
+    "progress": {
+      "stage": "report",
+      "files_total": 3,
+      "files_done": 3
+    },
+    "created_at": "2026-12-10T10:14:38.781007Z",
+    "started_at": "2026-12-10T10:14:38.787009Z",
+    "finished_at": "2026-12-10T10:14:41.355869Z",
+    "summary": {
+      "llm": {
+        "enabled": false
+      },
+      "by_category": {
+        "Security": 0,
+        "Reliability": 0,
+        "Performance": 0,
+        "Maintainability": 0
+      },
+      "by_severity": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 0,
+        "LOW": 0,
+        "INFO": 0
+      },
+      "files_skipped": [],
+      "files_analyzed": 3,
+      "findings_total": 0,
+      "rules_disabled": [
+        "MNT-001"
+      ],
+      "rules_not_run_llm": [
+        "REL-002",
+        "SEC-003"
+      ],
+      "rules_not_implemented": [
+        "SEC-002",
+        "SEC-006",
+        "SEC-007",
+        "SEC-008",
+        "SEC-010"
+      ],
+      "duration_sec": 2
+    },
+    "is_owner": true
+  },
+  "findings": []
+}

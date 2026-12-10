@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="55.595423000000004">
+<testsuite name="e2e\specs\правила.e2e.spec.ts" timestamp="2026-12-10T10:13:48.982Z" hostname="e2e" tests="2" failures="0" skipped="0" time="5.163" errors="0">
+<testcase name="E2E: правила › Каталог запрашивает GET /api/v1/rules (TC-RUL-17)" classname="e2e\specs\правила.e2e.spec.ts" time="2.231">
+</testcase>
+<testcase name="E2E: правила › MNT-001 находится по коду и названию и открывается из каталога (TC-MNT-06)" classname="e2e\specs\правила.e2e.spec.ts" time="2.932">
+</testcase>
+</testsuite>
+<testsuite name="e2e\specs\сопровождаемость.e2e.spec.ts" timestamp="2026-12-10T10:13:48.982Z" hostname="e2e" tests="1" failures="0" skipped="0" time="47.411" errors="0">
+<testcase name="TC-MNT-07–09: настройки, отчёт и JSON при двух проверках одного PR" classname="e2e\specs\сопровождаемость.e2e.spec.ts" time="47.411">
+</testcase>
+</testsuite>
+</testsuites>

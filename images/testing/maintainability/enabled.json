@@ -1,0 +1,127 @@
+{
+  "analysis": {
+    "id": "b6eccd7e-6baa-4237-83e1-17f4235fde1c",
+    "project_id": "777ed85f-c036-4c14-94e8-3bd77ae5b44a",
+    "project": {
+      "id": "777ed85f-c036-4c14-94e8-3bd77ae5b44a",
+      "name": "MNT 8a8e642f-7376-4368-a693-6d728b39303f",
+      "repo_full_name": "Alexge554/tpivt7_26.tp_ivt_team7_2026"
+    },
+    "pull_request": {
+      "number": 103,
+      "title": "[Testing] Протестировать правило сопровождаемости, его описание и результаты анализа",
+      "url": "https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/pull/103",
+      "head_sha": "74db3eced1923683ff35957f4cd694b895c8a4f0"
+    },
+    "source": "web",
+    "status": "completed",
+    "check_types": [
+      "static"
+    ],
+    "progress": {
+      "stage": "report",
+      "files_total": 3,
+      "files_done": 3
+    },
+    "created_at": "2026-12-10T10:14:15.816424Z",
+    "started_at": "2026-12-10T10:14:15.820424Z",
+    "finished_at": "2026-12-10T10:14:19.090671Z",
+    "summary": {
+      "llm": {
+        "enabled": false
+      },
+      "by_category": {
+        "Security": 0,
+        "Reliability": 0,
+        "Performance": 0,
+        "Maintainability": 3
+      },
+      "by_severity": {
+        "CRITICAL": 0,
+        "HIGH": 0,
+        "MEDIUM": 2,
+        "LOW": 1,
+        "INFO": 0
+      },
+      "files_skipped": [],
+      "files_analyzed": 3,
+      "findings_total": 3,
+      "rules_disabled": [],
+      "rules_not_run_llm": [
+        "REL-002",
+        "SEC-003"
+      ],
+      "rules_not_implemented": [
+        "SEC-002",
+        "SEC-006",
+        "SEC-007",
+        "SEC-008",
+        "SEC-010"
+      ],
+      "duration_sec": 3
+    },
+    "is_owner": true
+  },
+  "findings": [
+    {
+      "id": "e324f3c4-5edc-428d-8da4-e00f87c6f42a",
+      "rule_id": "MNT-001",
+      "check_type": "static",
+      "category": "Maintainability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/e2e/specs/правила.e2e.spec.ts",
+      "line_start": 6,
+      "line_end": 349,
+      "snippet": "() => {",
+      "message": "Цикломатическая сложность функции `test.describe('E2E: правила')`: 20 (порог 15). Ветвления: for 12, if 4, && и || 2, ?: 1.",
+      "recommendation": "Используйте ранние возвраты вместо вложенных if, вынесите самостоятельные блоки в отдельные методы, замените цепочки if и switch на таблицу соответствий (Map, объект-словарь) или полиморфизм.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null,
+      "complexity": 20,
+      "column_start": 31
+    },
+    {
+      "id": "bffa539c-daed-4021-86ea-9f4a246c875e",
+      "rule_id": "MNT-001",
+      "check_type": "static",
+      "category": "Maintainability",
+      "severity": "MEDIUM",
+      "confidence": 1,
+      "verified": null,
+      "file": "tests/e2e/specs/сопровождаемость.e2e.spec.ts",
+      "line_start": 15,
+      "line_end": 160,
+      "snippet": "async ({",
+      "message": "Цикломатическая сложность функции `test('TC-MNT-07–09: настройки, отчёт и JSON при двух проверках одного PR')`: 23 (порог 15). Ветвления: if 7, ?: 5, && и || 4, ?? 4, for 2.",
+      "recommendation": "Используйте ранние возвраты вместо вложенных if, вынесите самостоятельные блоки в отдельные методы, замените цепочки if и switch на таблицу соответствий (Map, объект-словарь) или полиморфизм.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null,
+      "complexity": 23,
+      "column_start": 76
+    },
+    {
+      "id": "0f49f25c-b44c-4ebc-be12-ad85edc65114",
+      "rule_id": "MNT-001",
+      "check_type": "static",
+      "category": "Maintainability",
+      "severity": "LOW",
+      "confidence": 1,
+      "verified": null,
+      "file": "qa/maintainability/ComplexityExample.java",
+      "line_start": 2,
+      "line_end": 15,
+      "snippet": "int score(int value) {",
+      "message": "Цикломатическая сложность метода `score`: 11 (порог 10). Ветвления: if 10.",
+      "recommendation": "Используйте ранние возвраты вместо вложенных if, вынесите самостоятельные блоки в отдельные методы, замените цепочки if и switch на таблицу соответствий (Map, объект-словарь) или полиморфизм.",
+      "suggested_fix": null,
+      "suppressed": false,
+      "feedback": null,
+      "complexity": 11,
+      "column_start": 9
+    }
+  ]
+}
