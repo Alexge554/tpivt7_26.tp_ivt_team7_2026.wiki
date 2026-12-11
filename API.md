@@ -79,7 +79,9 @@ GET /rules — правила каталога; у каждого check_type: st
 
 GET /github/repositories — репозитории, к которым у пользователя есть доступ на GitHub и к которым подключён GitHub App: {"items": \[{"full_name": "acme/shop-backend", "private": true}\], "install_url": "https://github.com/apps/\<app\>/installations/new"}. install_url — ссылка «Подключить ещё».
 
-GET /projects — проекты текущего пользователя, недавно использованные сверху: {"items": \[{"id": "…", "name": "shop-backend", "repo_full_name": "acme/shop-backend", "last_analysis_at": "2026-10-05T14:31:00Z"}\], "total": 3}; параметр q — поиск по названию.
+GET /projects — проекты текущего пользователя, недавно использованные сверху: {"items": \[{"id": "…", "name": "shop-backend", "repo_full_name": "acme/shop-backend", "last_analysis_at": "2026-10-05T14:31:00Z", "last_analysis_id": "…"}\], "total": 3}; параметр q — поиск по названию.
+
+`last_analysis_id` — ID последнего по времени запуска анализа текущего пользователя в этом проекте, срок хранения которого ещё не истёк. Если доступных анализов нет, поле равно `null`. Меню «Проекты» использует этот ID в ссылке на анализ или отчёт.
 
 POST /projects — тело {"name": "shop-backend", "repo_full_name": "acme/shop-backend"}. Ответ 201 с проектом. Ошибки: 422 validation_error (пустое или длиннее 100 символов название), 409 conflict (название уже есть у пользователя), 409 app_not_installed (репозиторий недоступен или без GitHub App). Репозиторий проекта потом не меняется.
 
