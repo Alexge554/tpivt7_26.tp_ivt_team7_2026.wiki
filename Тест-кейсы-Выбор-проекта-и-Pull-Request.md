@@ -6,6 +6,8 @@
 
 ### Выбор проекта
 
+В UI-PRJ-02, UI-PR-02 и TC-NEW-01 сохранено начальное состояние из [требований](Новая-проверка-требования). В текущей реализации при наличии данных автоматически выбираются первый проект и первый PR. Для проверки состояния без выбранного проекта в `E2E-PRFILES-02` выбор сбрасывается вручную.
+
 | ID | Название | Шаги | Ожидаемый результат |
 | --- | --- | --- | --- |
 | UI-PRJ-01 | Список проектов приходит из API | Открыть / ; дождаться #view-new-check ; проверить #project-select option и сеть | `GET /api/v1/projects` возвращает проекты пользователя. Селектор показывает их в порядке ответа, с подсказкой «Выберите проект» и пунктом «+ Новый проект». |
@@ -158,4 +160,4 @@
 
 В исходнике были отмечены статический список и предпросмотр PR, отсутствие создания проекта и возможность запуска без выбора. Для повторной проверки используйте `UI-PRJ-01`, `UI-PRJ-10`, `UI-PR-03`, `UI-FL-04` и `UI-NEG-01`.
 
-[API проектов](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/70e8296a6b608a00ee3cc1642ca264aaf9ecec43/core/docs/projects.md) · [API файлов PR](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/70e8296a6b608a00ee3cc1642ca264aaf9ecec43/core/docs/pr-files.md) · [Автотесты предпросмотра](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/70e8296a6b608a00ee3cc1642ca264aaf9ecec43/tests/e2e/specs/%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-pr.e2e.spec.ts)
+[API проектов](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/70e8296a6b608a00ee3cc1642ca264aaf9ecec43/core/docs/projects.md) · [API файлов PR](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/70e8296a6b608a00ee3cc1642ca264aaf9ecec43/core/docs/pr-files.md) · [Автотесты предпросмотра](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/master/tests/e2e/specs/%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-pr.e2e.spec.ts)
