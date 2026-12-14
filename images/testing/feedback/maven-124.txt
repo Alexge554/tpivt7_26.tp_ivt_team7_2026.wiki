@@ -1,0 +1,5 @@
+[INFO] Running ru.ssau.autoreview.FeedbackIntegrationTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 26.19 s -- in ru.ssau.autoreview.FeedbackIntegrationTests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-14T15:15:46+04:00
