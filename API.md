@@ -223,6 +223,12 @@ type — false_positive или fixed; comment необязателен, до 500
 
 **SARIF — GET /analyses/{id}/report.sarif.** Отчёт в SARIF 2.1.0 (уже формирует CLI).
 
+## Качество правил
+
+`GET /api/v1/quality/access` требует входа и возвращает `{"allowed": true}`, если GitHub-логин пользователя есть в `QUALITY_TEAM_LOGINS` (настройка `autoreview.quality.team-logins`). Если логина нет в списке, метод возвращает `{"allowed": false}`, а остальные методы `/api/v1/quality/**` отвечают `404`. При пустом списке доступ закрыт для всех.
+
+Участникам команды доступны статистика правил и её динамика, очередь отметок и изменение решений по ним, проверка порога уверенности LLM и экспорт CSV. Изменение и сброс решения требуют CSRF-токен. См. [контракт методов](https://github.com/Alexge554/tpivt7_26.tp_ivt_team7_2026/blob/master/core/docs/api.md#качество-правил) и [матрицу прав](Роль-и-права-доступа).
+
 ## Вебхук GitHub — POST /github/webhook
 
 | Заголовок | Использование |
